@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Little Sprouts Presentation</title>
+<style>
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+.slide {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding: 40px;
+  transition: transform 0.5s ease-in-out;
+}
+#slides {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  transform: translateY(0);
+}
+.nav {
+  position: fixed;
+  bottom: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+.nav button {
+  padding: 10px 20px;
+  font-size: 1rem;
+}
+h1, h2, h3 {
+  margin: 0 0 20px;
+}
+ul {
+  text-align: left;
+  max-width: 800px;
+}
+</style>
+</head>
+<body>
+<div id="slides">
+  <div class="slide" style="background:#4CAF50;color:white;">
+    <h1>Little Sprouts</h1>
+    <h2>Project Overview</h2>
+    <p>Learn to Read, Play to Grow 🌱</p>
+  </div>
+  <div class="slide" style="background:#2196F3;color:white;">
+    <h2>What We Are Doing</h2>
+    <ul>
+      <li>Offline-first, gamified reading app for rural India</li>
+      <li>Supports multiple Indian languages</li>
+      <li>Focus on phonics, stories, badges, and progress tracking</li>
+      <li>Aims for fluency through interactive lessons and rewards</li>
+    </ul>
+  </div>
+  <div class="slide" style="background:#FF9800;color:white;">
+    <h2>How We Are Doing It</h2>
+    <ul>
+      <li>Simple SPA architecture with custom router</li>
+      <li>Lightweight code suitable for low-end devices</li>
+      <li>Offline storage using browser APIs</li>
+      <li>Modular page rendering with TypeScript functions</li>
+    </ul>
+  </div>
+  <div class="slide" style="background:#9C27B0;color:white;">
+    <h2>Tech Stack</h2>
+    <ul>
+      <li>TypeScript for type safety</li>
+      <li>Vite as the build/dev tool</li>
+      <li>HTML/CSS for presentation & UI</li>
+      <li>No external frameworks (vanilla JS/TS)</li>
+      <li>OneDrive workspace, npm package management</li>
+    </ul>
+  </div>
+  <div class="slide" style="background:#F44336;color:white;">
+    <h2>Sustainable Development Goals</h2>
+    <ul>
+      <li>📚 Quality Education (SDG 4)</li>
+      <li>♻️ Reduced Inequalities (SDG 10)</li>
+      <li>🌱 Partnerships for the Goals (SDG 17)</li>
+      <li>📶 Industry, Innovation & Infrastructure (SDG 9)</li>
+      <li>✅ Goal A to Z: education, accessibility, offline tech</li>
+    </ul>
+  </div>
+  <div class="slide" style="background:#607D8B;color:white;">
+    <h2>A–Z Summary</h2>
+    <ul>
+      <li>A – Accessibility for all children</li>
+      <li>B – Badges & gamification</li>
+      <li>C – Custom SPA router</li>
+      <li>D – Downloadable/offline content</li>
+      <li>E – Efficient for low-end phones</li>
+      <li>F – Fluency goals</li>
+      <li>G – Gamified lessons</li>
+      <li>H – Home screen with stats</li>
+      <li>I – Indian language support</li>
+      <li>J – Joyful learning experience</li>
+      <li>K – Kannada and more languages</li>
+      <li>L – Little Sprouts mission</li>
+      <li>M – Modular TS pages</li>
+      <li>N – No external frameworks</li>
+      <li>O – Offline-first design</li>
+      <li>P – Parent/teacher reports</li>
+      <li>Q – Quality open-source code</li>
+      <li>R – Rewards & streaks</li>
+      <li>S – Story module for comprehension
+      <li>T – Technology stack: TypeScript + Vite</li>
+      <li>U – User-friendly UI</li>
+      <li>V – Vite for fast dev builds</li>
+      <li>W – Web standards HTML/CSS/TS</li>
+      <li>X – eXposure to multiple scripts</li>
+      <li>Y – Yearly goals (DAU, fluency)
+      <li>Z – Zero dependencies externally
+    </ul>
+  </div>
+  <div class="slide" style="background:#3F51B5;color:white;">
+    <h2>Thank You</h2>
+    <p>Contact us at <a href="mailto:info@littlesprouts.org" style="color:white;">info@littlesprouts.org</a></p>
+  </div>
+</div>
+
+<div class="nav">
+  <button id="prev">◀ Prev</button>
+  <button id="next">Next ▶</button>
+</div>
+
+<script>
+let index = 0;
+const slides = document.querySelectorAll('.slide');
+function update() {
+  const offset = -index * 100;
+  document.getElementById('slides').style.transform = `translateY(${offset}vh)`;
+}
+document.getElementById('prev').addEventListener('click', () => {
+  if (index > 0) index--;
+  update();
+});
+document.getElementById('next').addEventListener('click', () => {
+  if (index < slides.length - 1) index++;
+  update();
+});
+</script>
+</body>
+</html>

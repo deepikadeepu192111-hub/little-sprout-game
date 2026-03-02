@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Little Sprouts — Learn to Read, Play to Grow 🌱</title>
+  <meta name="description" content="Little Sprouts empowers every child in rural India to read fluently in their mother tongue through an offline-first, gamified app." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>" />
+</head>
+<body>
+  <div id="app">
+    <!-- Navigation -->
+    <nav id="bottom-nav" class="bottom-nav hidden">
+      <button data-route="home" class="nav-btn active" aria-label="Home">
+        <span class="nav-icon"></span>
+        <span class="nav-label">Home</span>
+      </button>
+      <button data-route="lesson" class="nav-btn" aria-label="Learn">
+        <span class="nav-icon"></span>
+        <span class="nav-label">Learn</span>
+      </button>
+      <button data-route="story" class="nav-btn" aria-label="Stories">
+        <span class="nav-icon"></span>
+        <span class="nav-label">Stories</span>
+      </button>
+      <button data-route="parent" class="nav-btn" aria-label="Rewards">
+        <span class="nav-icon"></span>
+        <span class="nav-label">Rewards</span>
+      </button>
+    </nav>
+
+    <!-- Page Container -->
+    <main id="page-container" class="page-container"></main>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
