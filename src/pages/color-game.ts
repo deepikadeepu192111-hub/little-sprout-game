@@ -31,7 +31,6 @@ function generateLevel(levelId: number): Level {
     
     // Fill tubes with colors (leave 2 empty tubes for movement)
     const fillTubes = tubeCount - 2;
-    const colorsPerTube = Math.floor((fillTubes * capacity) / colorCount);
     
     let colorIndex = 0;
     for (let tube = 0; tube < fillTubes; tube++) {
@@ -287,10 +286,10 @@ function handleTubeClick(tubeIndex: number) {
         } else {
             // Invalid move - show feedback
             playWrong();
-            const tubes = document.querySelectorAll('.tube');
+            const tubes = document.querySelectorAll('.tube') as NodeListOf<HTMLElement>;
             tubes[tubeIndex].style.animation = 'shake 0.5s ease';
             setTimeout(() => {
-                tubes[tubeIndex].style.animation = '';
+              tubes[tubeIndex].style.animation = '';
             }, 500);
         }
     }

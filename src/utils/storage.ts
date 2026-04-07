@@ -27,6 +27,8 @@ interface AppData {
     lastActive: string;
     theme?: string;
     isSignedIn?: boolean;
+    parentPhone?: string;
+    gdpr?: Record<string, any>;
 }
 
 const defaults: AppData = {
@@ -47,6 +49,8 @@ const defaults: AppData = {
     lastActive: new Date().toISOString(),
     theme: 'default',
     isSignedIn: false,
+    parentPhone: '',
+    gdpr: undefined,
 };
 
 export function getData(): AppData {

@@ -1,4 +1,4 @@
-import { playClick, playCorrect, playWrong } from '../utils/audio';
+import { playClick } from '../utils/audio';
 
 export function renderPlayToLearn(): string {
     setTimeout(() => {

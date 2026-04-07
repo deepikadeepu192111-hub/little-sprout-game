@@ -1,4 +1,3 @@
-import { getData } from '../utils/storage';
 import { createIcon } from '../utils/icons';
 
 interface ChildProfile {
