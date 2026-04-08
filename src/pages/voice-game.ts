@@ -1,136 +1,136 @@
 import { playClick, playCorrect, playWrong } from '../utils/audio';
 
 interface GameItem {
-    id: string;
-    name: string;
-    image: string;
-    category: string;
-    translations: Record<string, string>;
-    completed?: boolean;
+  id: string;
+  name: string;
+  image: string;
+  category: string;
+  translations: Record<string, string>;
+  completed?: boolean;
 }
 
 const gameItems: GameItem[] = [
-    {
-        id: '1',
-        name: 'apple',
-        image: '🍎',
-        category: 'fruits',
-        translations: {
-            'en': 'apple',
-            'hi': 'सेब',
-            'ta': 'ஆப்பிள்',
-            'te': 'ఆపిల్',
-            'kn': 'ಆಪಲ್',
-            'ml': 'ആപ്പിൾ',
-            'mr': 'सफरचंद',
-            'bn': 'আপেল',
-            'gu': 'સફરજન',
-            'pa': 'ਸੇਬ'
-        }
-    },
-    {
-        id: '2',
-        name: 'bat',
-        image: '🦇',
-        category: 'animals',
-        translations: {
-            'en': 'bat',
-            'hi': 'चमगादड़',
-            'ta': 'வௌவால்',
-            'te': 'గబ్బి',
-            'kn': 'ಬಾವಲಿ',
-            'ml': 'വവ്വാല്',
-            'mr': 'फलद्रुम',
-            'bn': 'বাদুড়',
-            'gu': 'પાંડુક',
-            'pa': 'ਚਮਗਾਦੜ'
-        }
-    },
-    {
-        id: '3',
-        name: 'cat',
-        image: '🐱',
-        category: 'animals',
-        translations: {
-            'en': 'cat',
-            'hi': 'बिल्ली',
-            'ta': 'பூனை',
-            'te': 'పిల్లి',
-            'kn': 'ಬೆಕ್ಕು',
-            'ml': 'പൂച്ച',
-            'mr': 'मांजर',
-            'bn': 'বিড়াল',
-            'gu': 'બિલાડી',
-            'pa': 'ਬਿੱਲੀ'
-        }
-    },
-    {
-        id: '4',
-        name: 'ball',
-        image: '⚽',
-        category: 'toys',
-        translations: {
-            'en': 'ball',
-            'hi': 'गेंद',
-            'ta': 'பந்து',
-            'te': 'బంతి',
-            'kn': 'ಚೆಂಡು',
-            'ml': 'പന്ത്',
-            'mr': 'चेंडू',
-            'bn': 'বল',
-            'gu': 'દડુ',
-            'pa': 'ਗੇਂਦ'
-        }
-    },
-    {
-        id: '5',
-        name: 'banana',
-        image: '🍌',
-        category: 'fruits',
-        translations: {
-            'en': 'banana',
-            'hi': 'केला',
-            'ta': 'வாழைப்பழம்',
-            'te': 'అరటి పండు',
-            'kn': 'ಬಾಳೆ ಹಣ್ಣು',
-            'ml': 'വാഴപ്പഴം',
-            'mr': 'केळे',
-            'bn': 'কলা',
-            'gu': 'કેળું',
-            'pa': 'ਕੇਲਾ'
-        }
-    },
-    {
-        id: '6',
-        name: 'dog',
-        image: '🐕',
-        category: 'animals',
-        translations: {
-            'en': 'dog',
-            'hi': 'कुत्ता',
-            'ta': 'நாய்',
-            'te': 'కుక్క',
-            'kn': 'ನಾಯಿ',
-            'ml': 'നായ',
-            'mr': 'कुत्रा',
-            'bn': 'কুকুর',
-            'gu': 'કૂતરો',
-            'pa': 'ਕੁੱਤਾ'
-        }
+  {
+    id: '1',
+    name: 'apple',
+    image: '🍎',
+    category: 'fruits',
+    translations: {
+      'en': 'apple',
+      'hi': 'सेब',
+      'ta': 'ஆப்பிள்',
+      'te': 'ఆపిల్',
+      'kn': 'ಆಪಲ್',
+      'ml': 'ആപ്പിൾ',
+      'mr': 'सफरचंद',
+      'bn': 'আপেল',
+      'gu': 'સફરજન',
+      'pa': 'ਸੇਬ'
     }
+  },
+  {
+    id: '2',
+    name: 'bat',
+    image: '🦇',
+    category: 'animals',
+    translations: {
+      'en': 'bat',
+      'hi': 'चमगादड़',
+      'ta': 'வௌவால்',
+      'te': 'గబ్బి',
+      'kn': 'ಬಾವಲಿ',
+      'ml': 'വവ്വാല്',
+      'mr': 'फलद्रुम',
+      'bn': 'বাদুড়',
+      'gu': 'પાંડુક',
+      'pa': 'ਚਮਗਾਦੜ'
+    }
+  },
+  {
+    id: '3',
+    name: 'cat',
+    image: '🐱',
+    category: 'animals',
+    translations: {
+      'en': 'cat',
+      'hi': 'बिल्ली',
+      'ta': 'பூனை',
+      'te': 'పిల్లి',
+      'kn': 'ಬೆಕ್ಕು',
+      'ml': 'പൂച്ച',
+      'mr': 'मांजर',
+      'bn': 'বিড়াল',
+      'gu': 'બિલાડી',
+      'pa': 'ਬਿੱਲੀ'
+    }
+  },
+  {
+    id: '4',
+    name: 'ball',
+    image: '⚽',
+    category: 'toys',
+    translations: {
+      'en': 'ball',
+      'hi': 'गेंद',
+      'ta': 'பந்து',
+      'te': 'బంతి',
+      'kn': 'ಚೆಂಡು',
+      'ml': 'പന്ത്',
+      'mr': 'चेंडू',
+      'bn': 'বল',
+      'gu': 'દડુ',
+      'pa': 'ਗੇਂਦ'
+    }
+  },
+  {
+    id: '5',
+    name: 'banana',
+    image: '🍌',
+    category: 'fruits',
+    translations: {
+      'en': 'banana',
+      'hi': 'केला',
+      'ta': 'வாழைப்பழம்',
+      'te': 'అరటి పండు',
+      'kn': 'ಬಾಳೆ ಹಣ್ಣು',
+      'ml': 'വാഴപ്പഴം',
+      'mr': 'केळे',
+      'bn': 'কলা',
+      'gu': 'કેળું',
+      'pa': 'ਕੇਲਾ'
+    }
+  },
+  {
+    id: '6',
+    name: 'dog',
+    image: '🐕',
+    category: 'animals',
+    translations: {
+      'en': 'dog',
+      'hi': 'कुत्ता',
+      'ta': 'நாய்',
+      'te': 'కుక్క',
+      'kn': 'ನಾಯಿ',
+      'ml': 'നായ',
+      'mr': 'कुत्रा',
+      'bn': 'কুকুর',
+      'gu': 'કૂતરો',
+      'pa': 'ਕੁੱਤਾ'
+    }
+  }
 ];
 
 const languages = [
-    { code: 'en', name: 'English', flag: '🇺🇸' },
-    { code: 'hi', name: 'हिंदी', flag: '🇮🇳' },
-    { code: 'ta', name: 'தமிழ்', flag: '🇱🇰' },
-    { code: 'te', name: 'తెలుగు', flag: '🇮🇳' },
-    { code: 'kn', name: 'ಕನ್ನಡ', flag: '🇮🇳' },
-    { code: 'ml', name: 'മലയാളം', flag: '🇮🇳' },
-    { code: 'mr', name: 'मराठी', flag: '🇮🇳' },
-    { code: 'bn', name: 'বাংলা', flag: '🇧🇩' },
-    { code: 'gu', name: 'ગુજરાતી', flag: '🇮🇳' },
-    { code: 'pa', name: 'ਪੰਜਾਬੀ', flag: '🇮🇳' }
+  { code: 'en', name: 'English', flag: '🇺🇸' },
+  { code: 'hi', name: 'हिंदी', flag: '🇮🇳' },
+  { code: 'ta', name: 'தமிழ்', flag: '🇱🇰' },
+  { code: 'te', name: 'తెలుగు', flag: '🇮🇳' },
+  { code: 'kn', name: 'ಕನ್ನಡ', flag: '🇮🇳' },
+  { code: 'ml', name: 'മലയാളം', flag: '🇮🇳' },
+  { code: 'mr', name: 'मराठी', flag: '🇮🇳' },
+  { code: 'bn', name: 'বাংলা', flag: '🇧🇩' },
+  { code: 'gu', name: 'ગુજરાતી', flag: '🇮🇳' },
+  { code: 'pa', name: 'ਪੰਜਾਬੀ', flag: '🇮🇳' }
 ];
 
 let currentLanguage = 'en';
@@ -141,13 +141,13 @@ let isListening = false;
 let recognition: any = null;
 
 export function renderVoiceGame(): string {
-    setTimeout(() => {
-        initializeVoiceRecognition();
-        setupEventListeners();
-        startNewRound();
-    }, 300);
+  setTimeout(() => {
+    initializeVoiceRecognition();
+    setupEventListeners();
+    startNewRound();
+  }, 300);
 
-    return `
+  return `
     <div style="text-align:center;padding-top:16px; position:relative;">
       <span style="font-size:3rem; animation: float 4s ease-in-out infinite;">🎤</span>
       <h1 style="margin:8px 0 4px;">Voice Challenge</h1>
@@ -297,286 +297,286 @@ export function renderVoiceGame(): string {
 }
 
 function initializeVoiceRecognition() {
-    if ('webkitSpeechRecognition' in window || 'SpeechRecognition' in window) {
-        const SpeechRecognition = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
-        recognition = new SpeechRecognition();
-        
-        recognition.continuous = false;
-        recognition.interimResults = false;
-        recognition.lang = getLanguageCode(currentLanguage);
+  if ('webkitSpeechRecognition' in window || 'SpeechRecognition' in window) {
+    const SpeechRecognition = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
+    recognition = new SpeechRecognition();
 
-        recognition.onresult = (event: any) => {
-            const transcript = event.results[0][0].transcript.toLowerCase().trim();
-            const confidence = Math.round(event.results[0][0].confidence * 100);
-            checkAnswer(transcript, confidence);
-        };
+    recognition.continuous = false;
+    recognition.interimResults = false;
+    recognition.lang = getLanguageCode(currentLanguage);
 
-        recognition.onerror = (event: any) => {
-            console.error('Speech recognition error:', event.error);
-            stopListening();
-            showError('Could not understand. Please try again!');
-        };
+    recognition.onresult = (event: any) => {
+      const transcript = event.results[0][0].transcript.toLowerCase().trim();
+      const confidence = Math.round(event.results[0][0].confidence * 100);
+      checkAnswer(transcript, confidence);
+    };
 
-        recognition.onend = () => {
-            stopListening();
-        };
-    } else {
-        showError('Speech recognition is not supported in your browser.');
-    }
+    recognition.onerror = (event: any) => {
+      console.error('Speech recognition error:', event.error);
+      stopListening();
+      showError('Could not understand. Please try again!');
+    };
+
+    recognition.onend = () => {
+      stopListening();
+    };
+  } else {
+    showError('Speech recognition is not supported in your browser.');
+  }
 }
 
 function getLanguageCode(lang: string): string {
-    const langMap: Record<string, string> = {
-        'en': 'en-US',
-        'hi': 'hi-IN',
-        'ta': 'ta-IN',
-        'te': 'te-IN',
-        'kn': 'kn-IN',
-        'ml': 'ml-IN',
-        'mr': 'mr-IN',
-        'bn': 'bn-IN',
-        'gu': 'gu-IN',
-        'pa': 'pa-IN'
-    };
-    return langMap[lang] || 'en-US';
+  const langMap: Record<string, string> = {
+    'en': 'en-US',
+    'hi': 'hi-IN',
+    'ta': 'ta-IN',
+    'te': 'te-IN',
+    'kn': 'kn-IN',
+    'ml': 'ml-IN',
+    'mr': 'mr-IN',
+    'bn': 'bn-IN',
+    'gu': 'gu-IN',
+    'pa': 'pa-IN'
+  };
+  return langMap[lang] || 'en-US';
 }
 
 function setupEventListeners() {
-    const voiceBtn = document.getElementById('voice-btn');
-    const languageSelect = document.getElementById('language-select');
-    const restartBtn = document.getElementById('restart-btn');
+  const voiceBtn = document.getElementById('voice-btn');
+  const languageSelect = document.getElementById('language-select');
+  const restartBtn = document.getElementById('restart-btn');
 
-    voiceBtn?.addEventListener('click', toggleListening);
-    
-    languageSelect?.addEventListener('change', (e) => {
-        currentLanguage = (e.target as HTMLSelectElement).value;
-        if (recognition) {
-            recognition.lang = getLanguageCode(currentLanguage);
-        }
-    });
+  voiceBtn?.addEventListener('click', toggleListening);
 
-    restartBtn?.addEventListener('click', restartGame);
+  languageSelect?.addEventListener('change', (e) => {
+    currentLanguage = (e.target as HTMLSelectElement).value;
+    if (recognition) {
+      recognition.lang = getLanguageCode(currentLanguage);
+    }
+  });
+
+  restartBtn?.addEventListener('click', restartGame);
 }
 
 function startNewRound() {
-    const availableItems = gameItems.filter(item => !item.completed);
-    if (availableItems.length === 0) {
-        endGame();
-        return;
-    }
+  const availableItems = gameItems.filter(item => !item.completed);
+  if (availableItems.length === 0) {
+    endGame();
+    return;
+  }
 
-    currentItem = availableItems[Math.floor(Math.random() * availableItems.length)];
-    
-    const imageEl = document.getElementById('current-image');
-    const instructionEl = document.getElementById('instruction');
-    const voiceBtn = document.getElementById('voice-btn');
-    
-    if (imageEl) imageEl.textContent = currentItem.image;
-    
-    // Update instruction and button based on recognition availability
-    if (instructionEl) {
-        if (!recognition) {
-            instructionEl.textContent = 'Voice recognition not available in this browser.';
-            if (voiceBtn) {
-                voiceBtn.textContent = '🚫 Voice Not Available';
-                voiceBtn.disabled = true;
-                voiceBtn.classList.add('btn-disabled');
-            }
-        } else {
-            instructionEl.textContent = 'What do you see? Say it out loud!';
-            if (voiceBtn) {
-                voiceBtn.textContent = '🎤 Start Speaking';
-                voiceBtn.disabled = false;
-                voiceBtn.classList.remove('btn-disabled');
-            }
-        }
+  currentItem = availableItems[Math.floor(Math.random() * availableItems.length)];
+
+  const imageEl = document.getElementById('current-image');
+  const instructionEl = document.getElementById('instruction');
+  const voiceBtn = document.getElementById('voice-btn') as HTMLButtonElement | null;
+
+  if (imageEl) imageEl.textContent = currentItem.image;
+
+  // Update instruction and button based on recognition availability
+  if (instructionEl) {
+    if (!recognition) {
+      instructionEl.textContent = 'Voice recognition not available in this browser.';
+      if (voiceBtn) {
+        voiceBtn.textContent = '🚫 Voice Not Available';
+        voiceBtn.disabled = true;
+        voiceBtn.classList.add('btn-disabled');
+      }
+    } else {
+      instructionEl.textContent = 'What do you see? Say it out loud!';
+      if (voiceBtn) {
+        voiceBtn.textContent = '🎤 Start Speaking';
+        voiceBtn.disabled = false;
+        voiceBtn.classList.remove('btn-disabled');
+      }
     }
-    
-    // Reset UI
-    hideResult();
-    updateScore();
+  }
+
+  // Reset UI
+  hideResult();
+  updateScore();
 }
 
 function toggleListening() {
-    if (isListening) {
-        stopListening();
-    } else {
-        startListening();
-    }
+  if (isListening) {
+    stopListening();
+  } else {
+    startListening();
+  }
 }
 
 function startListening() {
-    if (!recognition || !currentItem) {
-        showError('Voice recognition not available. Please refresh the page.');
-        return;
-    }
+  if (!recognition || !currentItem) {
+    showError('Voice recognition not available. Please refresh the page.');
+    return;
+  }
 
-    isListening = true;
-    const voiceBtn = document.getElementById('voice-btn');
-    const listeningIndicator = document.getElementById('listening-indicator');
-    
-    if (voiceBtn) {
-        voiceBtn.innerHTML = '⏹️ Stop Listening';
-        voiceBtn.classList.add('btn-danger');
-    }
-    
-    if (listeningIndicator) {
-        listeningIndicator.style.display = 'block';
-    }
+  isListening = true;
+  const voiceBtn = document.getElementById('voice-btn');
+  const listeningIndicator = document.getElementById('listening-indicator');
 
-    try {
-        recognition.start();
-    } catch (error) {
-        console.error('Failed to start recognition:', error);
-        stopListening();
-        showError('Failed to start voice recognition. Please try again.');
-    }
+  if (voiceBtn) {
+    voiceBtn.innerHTML = '⏹️ Stop Listening';
+    voiceBtn.classList.add('btn-danger');
+  }
+
+  if (listeningIndicator) {
+    listeningIndicator.style.display = 'block';
+  }
+
+  try {
+    recognition.start();
+  } catch (error) {
+    console.error('Failed to start recognition:', error);
+    stopListening();
+    showError('Failed to start voice recognition. Please try again.');
+  }
 }
 
 function stopListening() {
-    isListening = false;
-    const voiceBtn = document.getElementById('voice-btn');
-    const listeningIndicator = document.getElementById('listening-indicator');
-    
-    if (voiceBtn) {
-        voiceBtn.innerHTML = '🎤 Start Speaking';
-        voiceBtn.classList.remove('btn-danger');
-    }
-    
-    if (listeningIndicator) {
-        listeningIndicator.style.display = 'none';
-    }
+  isListening = false;
+  const voiceBtn = document.getElementById('voice-btn');
+  const listeningIndicator = document.getElementById('listening-indicator');
 
-    if (recognition) {
-        try {
-            recognition.stop();
-        } catch (error) {
-            // Already stopped
-        }
+  if (voiceBtn) {
+    voiceBtn.innerHTML = '🎤 Start Speaking';
+    voiceBtn.classList.remove('btn-danger');
+  }
+
+  if (listeningIndicator) {
+    listeningIndicator.style.display = 'none';
+  }
+
+  if (recognition) {
+    try {
+      recognition.stop();
+    } catch (error) {
+      // Already stopped
     }
+  }
 }
 
 function checkAnswer(transcript: string, confidence: number) {
-    if (!currentItem) return;
+  if (!currentItem) return;
 
-    const correctAnswer = currentItem.translations[currentLanguage].toLowerCase();
-    const isCorrect = transcript.includes(correctAnswer) || correctAnswer.includes(transcript);
-    
-    showConfidence(confidence);
-    
-    if (isCorrect) {
-        handleCorrectAnswer();
-    } else {
-        handleWrongAnswer(transcript, correctAnswer);
-    }
+  const correctAnswer = currentItem.translations[currentLanguage].toLowerCase();
+  const isCorrect = transcript.includes(correctAnswer) || correctAnswer.includes(transcript);
+
+  showConfidence(confidence);
+
+  if (isCorrect) {
+    handleCorrectAnswer();
+  } else {
+    handleWrongAnswer(transcript, correctAnswer);
+  }
 }
 
 function handleCorrectAnswer() {
-    if (!currentItem) return;
-    
-    playCorrect();
-    currentItem.completed = true;
-    score += 10;
-    itemsCompleted++;
-    
-    showResult(true, `🎉 Excellent! You said "${currentItem.translations[currentLanguage]}" correctly!`);
-    updateScore();
-    
-    setTimeout(() => {
-        startNewRound();
-    }, 2000);
+  if (!currentItem) return;
+
+  playCorrect();
+  currentItem.completed = true;
+  score += 10;
+  itemsCompleted++;
+
+  showResult(true, `🎉 Excellent! You said "${currentItem.translations[currentLanguage]}" correctly!`);
+  updateScore();
+
+  setTimeout(() => {
+    startNewRound();
+  }, 2000);
 }
 
 function handleWrongAnswer(transcript: string, correctAnswer: string) {
-    if (!currentItem) return;
-    
-    playWrong();
-    showResult(false, `🤔 You said "${transcript}". The correct answer is "${correctAnswer}". Try again!`);
-    
-    setTimeout(() => {
-        hideResult();
-    }, 3000);
+  if (!currentItem) return;
+
+  playWrong();
+  showResult(false, `🤔 You said "${transcript}". The correct answer is "${correctAnswer}". Try again!`);
+
+  setTimeout(() => {
+    hideResult();
+  }, 3000);
 }
 
 function showResult(isCorrect: boolean, message: string) {
-    const resultDisplay = document.getElementById('result-display');
-    const resultContent = document.getElementById('result-content');
-    
-    if (resultDisplay && resultContent) {
-        resultContent.innerHTML = `
+  const resultDisplay = document.getElementById('result-display');
+  const resultContent = document.getElementById('result-content');
+
+  if (resultDisplay && resultContent) {
+    resultContent.innerHTML = `
           <div class="card ${isCorrect ? 'correct-answer' : 'wrong-answer'}" style="padding:16px;">
             <p style="margin:0;font-weight:bold;">${message}</p>
           </div>
         `;
-        resultDisplay.style.display = 'block';
-    }
+    resultDisplay.style.display = 'block';
+  }
 }
 
 function hideResult() {
-    const resultDisplay = document.getElementById('result-display');
-    if (resultDisplay) {
-        resultDisplay.style.display = 'none';
-    }
+  const resultDisplay = document.getElementById('result-display');
+  if (resultDisplay) {
+    resultDisplay.style.display = 'none';
+  }
 }
 
 function showConfidence(confidence: number) {
-    const confidenceBar = document.getElementById('confidence-bar');
-    const confidenceFill = document.getElementById('confidence-fill');
-    const confidenceValue = document.getElementById('confidence-value');
-    
-    if (confidenceBar && confidenceFill && confidenceValue) {
-        confidenceBar.style.display = 'block';
-        confidenceFill.style.width = `${confidence}%`;
-        confidenceValue.textContent = `${confidence}%`;
-        
-        setTimeout(() => {
-            confidenceBar.style.display = 'none';
-        }, 2000);
-    }
+  const confidenceBar = document.getElementById('confidence-bar');
+  const confidenceFill = document.getElementById('confidence-fill');
+  const confidenceValue = document.getElementById('confidence-value');
+
+  if (confidenceBar && confidenceFill && confidenceValue) {
+    confidenceBar.style.display = 'block';
+    confidenceFill.style.width = `${confidence}%`;
+    confidenceValue.textContent = `${confidence}%`;
+
+    setTimeout(() => {
+      confidenceBar.style.display = 'none';
+    }, 2000);
+  }
 }
 
 function showError(message: string) {
-    const resultDisplay = document.getElementById('result-display');
-    const resultContent = document.getElementById('result-content');
-    
-    if (resultDisplay && resultContent) {
-        resultContent.innerHTML = `
+  const resultDisplay = document.getElementById('result-display');
+  const resultContent = document.getElementById('result-content');
+
+  if (resultDisplay && resultContent) {
+    resultContent.innerHTML = `
           <div class="card wrong-answer" style="padding:16px;">
             <p style="margin:0;font-weight:bold;">${message}</p>
           </div>
         `;
-        resultDisplay.style.display = 'block';
-        
-        setTimeout(() => {
-            hideResult();
-        }, 3000);
-    }
+    resultDisplay.style.display = 'block';
+
+    setTimeout(() => {
+      hideResult();
+    }, 3000);
+  }
 }
 
 function updateScore() {
-    const scoreEl = document.getElementById('score');
-    const progressEl = document.getElementById('progress');
-    
-    if (scoreEl) scoreEl.textContent = score.toString();
-    if (progressEl) progressEl.textContent = `${itemsCompleted}/${gameItems.length}`;
+  const scoreEl = document.getElementById('score');
+  const progressEl = document.getElementById('progress');
+
+  if (scoreEl) scoreEl.textContent = score.toString();
+  if (progressEl) progressEl.textContent = `${itemsCompleted}/${gameItems.length}`;
 }
 
 function restartGame() {
-    playClick();
-    score = 0;
-    itemsCompleted = 0;
-    gameItems.forEach(item => delete item.completed);
-    startNewRound();
+  playClick();
+  score = 0;
+  itemsCompleted = 0;
+  gameItems.forEach(item => delete item.completed);
+  startNewRound();
 }
 
 function endGame() {
-    const imageEl = document.getElementById('current-image');
-    const instructionEl = document.getElementById('instruction');
-    const voiceBtn = document.getElementById('voice-btn');
-    
-    if (imageEl) imageEl.textContent = '🏆';
-    if (instructionEl) {
-        instructionEl.innerHTML = `
+  const imageEl = document.getElementById('current-image');
+  const instructionEl = document.getElementById('instruction');
+  const voiceBtn = document.getElementById('voice-btn');
+
+  if (imageEl) imageEl.textContent = '🏆';
+  if (instructionEl) {
+    instructionEl.innerHTML = `
           <div style="font-size:1.2rem;color:var(--primary);font-weight:bold;margin-bottom:8px;">
             Game Complete!
           </div>
@@ -584,10 +584,10 @@ function endGame() {
             Final Score: ${score} points
           </div>
         `;
-    }
-    
-    if (voiceBtn) {
-        voiceBtn.textContent = '🔄 Play Again';
-        voiceBtn.onclick = restartGame;
-    }
+  }
+
+  if (voiceBtn) {
+    voiceBtn.textContent = '🔄 Play Again';
+    voiceBtn.onclick = restartGame;
+  }
 }
